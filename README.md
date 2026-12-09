@@ -24,3 +24,9 @@ Coming soon...
 ### Contact
 
 - GitHub: [@mtaha-u](https://github.com/mtaha-u)
+
+- ### Currently Learning
+
+- Web Development
+- Advanced Python Programming
+- Software Development
