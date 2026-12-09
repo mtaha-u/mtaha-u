@@ -25,7 +25,7 @@ Coming soon...
 
 - GitHub: [@mtaha-u](https://github.com/mtaha-u)
 
-- ### Currently Learning
+### Currently Learning
 
 - Web Development
 - Advanced Python Programming
