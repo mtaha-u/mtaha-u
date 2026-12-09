@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**mtaha-u/mtaha-u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammadtaha Shariati 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Junior Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in software development and web technologies. I enjoy solving problems, learning new technologies, and building practical projects.
+
+### About Me
+
+- 🎓 Computer Science Student at the University of Tabriz
+- 💻 Interested in Software Development and Web Development
+- 🌱 Continuously learning and improving my programming skills
+- 🧠 Interested in problem-solving and algorithmic thinking
+
+### Technologies & Tools
+
+- **Languages:** Python, C, C#
+- **Tools:** Git, GitHub, VS Code, Visual Studio
+
+### Featured Projects
+
+Coming soon...
+
+### Contact
+
+- GitHub: [@mtaha-u](https://github.com/mtaha-u)
